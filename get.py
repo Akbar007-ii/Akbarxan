@@ -1,0 +1,2 @@
+print('Kyrgyzstan')
+input = ('Mamleketin: ')
