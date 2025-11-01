@@ -1,11 +1,1 @@
-rfj;kejrg;qmerg
-egrergqer
-regq
-rr
-qrqe
-rqerg
-egtwtg
-wegqreg
-qer
-rqerger
-g
+print('hello')
